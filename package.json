@@ -1,0 +1,14 @@
+{
+  "description": "Site da VTB Cestas Básicas: área do cliente com os itens da cesta e área do desenvolvedor com senha para gerenciar produtos.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "name": "vtb-cestas-basicas",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}
